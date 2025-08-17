@@ -1,0 +1,26 @@
+body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+    h1 {
+      margin-bottom: 10px;
+    }
+    .container {
+      display: flex;
+      gap: 10px;
+      border: 10px solid #001f3f;
+      background: #001f3f;
+      padding: 10px;
+      margin: 15px 0;
+    }
+    .child {
+      background: #0074D9;
+      color: white;
+      padding: 15px;
+    }
+    .green {
+      background: #2ECC40;
+    }
+    .orange {
+      background: #FF851B;
+    }
